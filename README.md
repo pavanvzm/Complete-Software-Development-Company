@@ -1,8 +1,8 @@
-# ⚔️ OpenBuff
+
 
 > Terminal-based AI coding assistant — a lightweight, privacy-focused alternative to Cursor or Devin.
 
-OpenBuff is an open-source, model-agnostic CLI tool that reads your local codebase and executes natural language instructions to modify, create, or refactor code. It uses a multi-agent pipeline powered by LangGraph to plan, code, execute, and self-correct.
+
 
 ## ✨ Features
 
